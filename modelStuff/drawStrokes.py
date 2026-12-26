@@ -9,9 +9,6 @@ from svgelements import SVG, Path, Matrix, Point, CubicBezier
 #path = "modelStuff//kanji//0f9a8.svg"
 path = "modelStuff//kanji//0f9ab.svg"
 
-# with open(path, "r", encoding="utf-8") as file:
-#     print(file.read())
-
 
 root = tk.Tk()
 root.title("test")
@@ -55,7 +52,6 @@ def perform_random_length(element):
         element.reify()
         element.stroke_width = width
 
-    return
 
 def perform_random_squiggle(element):
     if random.randint(0, 10) % 2 == 0:
@@ -79,6 +75,7 @@ def perform_random_squiggle(element):
                     seg.control1 += x_offset
 
 count = 0
+
 
 for j in range(6):
     for i in range(4):

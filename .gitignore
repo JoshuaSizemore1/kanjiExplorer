@@ -13,3 +13,6 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Generated dataset (rebuild with modelStuff/createDataset)
+kanji_variations_dataset/
